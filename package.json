@@ -1,0 +1,53 @@
+{
+  "name": "dsh-persian",
+  "version": "1.0.0",
+  "description": "Persian (Farsi) support for DeepSeek Harness in one plugin: per-block RTL for chat and Markdown, a Persian font picker, and correct Persian code comments.",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "harness",
+    "dsh",
+    "persian",
+    "farsi",
+    "rtl",
+    "bidi",
+    "font",
+    "i18n"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m38d1/dsh-persian.git"
+  },
+  "homepage": "https://github.com/m38d1/dsh-persian#readme",
+  "bugs": {
+    "url": "https://github.com/m38d1/dsh-persian/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

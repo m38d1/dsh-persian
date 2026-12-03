@@ -1,0 +1,10 @@
+# dsh-persian — bundle patch layer.
+#
+# Registers the single Loader row that mounts the plugin. The row name is this
+# package's npm name, resolved from the profile's node_modules after
+# installation. The Host half declares the font preference and injects the
+# saved font into the page shell; all direction decisions live in the browser
+# half (`lib/client.js`).
+- insert:
+    - id: dsh-persian
+      name: dsh-persian
